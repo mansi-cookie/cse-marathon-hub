@@ -3,37 +3,58 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>CSE Marathon Hub — 26-Week Mastery Roadmap (AI/ML, Cloud &amp; Cybersecurity)</title>
+  <title>CSE Marathon Hub · Sakura &amp; Lavender Edition</title>
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
+  <!-- Floating Cherry Blossom Breeze Canvas -->
+  <canvas id="sakura-canvas" aria-hidden="true"></canvas>
+
+  <!-- Soft Ambient Mist Orbs -->
+  <div class="ambient-glow glow-lavender" aria-hidden="true"></div>
+  <div class="ambient-glow glow-sakura" aria-hidden="true"></div>
+
   <div class="app-shell">
     <!-- Mobile Top Bar -->
     <header class="mobile-header">
       <button id="menu-toggle" class="icon-btn" aria-label="Toggle Menu">&#9776;</button>
-      <span class="mobile-title">CSE Marathon Hub</span>
+      <span class="mobile-title">&#127800; Sakura CSE Hub</span>
       <button id="theme-toggle-mobile" class="icon-btn" aria-label="Toggle Theme">&#9788;</button>
     </header>
 
     <!-- Sidebar -->
     <aside id="sidebar" class="sidebar">
       <div class="brand">
-        <div class="brand-badge">B.Tech CSE · Sem 4+</div>
+        <div class="brand-badge">&#127800; B.Tech CSE · Sem 4+</div>
         <h1>CSE Marathon Hub</h1>
-        <p class="brand-sub">26-Week Deep Mastery Plan<br/>Cloud · AI/ML · Cybersecurity</p>
+        <p class="brand-sub">Sakura &amp; Lavender Edition<br/>Cloud · AI/ML · Cybersecurity</p>
       </div>
 
-      <!-- Overall Progress Card -->
-      <div class="progress-card">
-        <div class="progress-row">
-          <span>Overall Mastery</span>
+      <!-- Growing Sakura Tree & Mastery Card -->
+      <div class="progress-card sakura-garden-card">
+        <svg class="garden-petal-stream" viewBox="0 0 100 65" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <path d="M10 42 Q45 20 88 28" stroke="#f472b6" stroke-width="1" stroke-dasharray="3 4" fill="none" opacity="0.5"/>
+          <ellipse cx="78" cy="18" rx="5.5" ry="2.5" transform="rotate(-20 78 18)" fill="#f9a8d4" opacity="0.88"/>
+          <ellipse cx="52" cy="24" rx="5" ry="2.3" transform="rotate(16 52 24)" fill="#ddd6fe" opacity="0.88"/>
+          <ellipse cx="28" cy="36" rx="4.5" ry="2.1" transform="rotate(-15 28 36)" fill="#fbcfe8" opacity="0.88"/>
+          <ellipse cx="64" cy="40" rx="5" ry="2.2" transform="rotate(24 64 40)" fill="#86efac" opacity="0.72"/>
+        </svg>
+        <div class="garden-header">
+          <span>Your Sakura Tree</span>
           <strong id="overall-pct">0%</strong>
         </div>
+
+        <div id="sakura-tree-wrap" class="sakura-tree-wrap" aria-label="Growing cherry blossom tree showing your progress">
+          <!-- Dynamic Growing SVG Tree rendered by app.js -->
+        </div>
+
+        <div id="tree-stage-label" class="tree-stage-label">Stage 1 · Sprouting Seed</div>
+
         <div class="progress-track">
           <div id="overall-bar" class="progress-fill" style="width: 0%"></div>
         </div>
         <div class="progress-meta">
-          <span id="overall-counts">0 / 0 tasks</span>
+          <span id="overall-counts">0 / 33 tasks</span>
           <span id="lc-mini-badge">LC: 0 solved</span>
         </div>
       </div>
@@ -41,17 +62,17 @@
       <!-- Navigation -->
       <nav class="nav-list" aria-label="Course Phases">
         <button class="nav-item active" data-view="overview">
-          <span class="nav-icon">&#127919;</span>
+          <span class="nav-icon">&#127800;</span>
           <span class="nav-text">
             <strong>Marathon Overview</strong>
             <small>26-Week Map &amp; Daily Routine</small>
           </span>
         </button>
 
-        <div class="nav-section-label">Learning Phases</div>
+        <div class="nav-section-label">Blossom Phases</div>
 
         <button class="nav-item" data-view="phase-0">
-          <span class="nav-icon">&#128640;</span>
+          <span class="nav-icon">&#127793;</span>
           <span class="nav-text">
             <strong>Phase 0 · Launchpad</strong>
             <small>Weeks 1–3 · Lang, Git, Linux, Net</small>
@@ -108,7 +129,10 @@
 
       <!-- Sidebar Footer Controls -->
       <div class="sidebar-footer">
-        <button id="theme-toggle" class="btn-secondary full-width">&#9788; Toggle Light / Dark</button>
+        <div class="footer-actions">
+          <button id="breeze-toggle" class="btn-secondary" style="flex:1">&#127811; Breeze: On</button>
+          <button id="theme-toggle" class="btn-secondary" style="flex:1">&#9788; Theme</button>
+        </div>
         <div class="footer-actions">
           <button id="export-btn" class="btn-ghost" title="Backup your progress">Export</button>
           <button id="reset-btn" class="btn-ghost danger" title="Reset saved progress">Reset</button>
@@ -125,7 +149,7 @@
   <!-- Toast Notification -->
   <div id="toast" class="toast" role="status" aria-live="polite"></div>
 
-  <!-- Data Modules (loaded as classic scripts so file:// and http:// both work seamlessly) -->
+  <!-- Data Modules (flat root paths so both local open & GitHub web upload work effortlessly) -->
   <script src="overview.js"></script>
   <script src="phase0.js"></script>
   <script src="phase1.js"></script>
