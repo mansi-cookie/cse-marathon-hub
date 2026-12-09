@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CSE Marathon Hub — 26-Week Mastery Roadmap (AI/ML, Cloud &amp; Cybersecurity)</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <!-- Mobile Top Bar -->
+    <header class="mobile-header">
+      <button id="menu-toggle" class="icon-btn" aria-label="Toggle Menu">&#9776;</button>
+      <span class="mobile-title">CSE Marathon Hub</span>
+      <button id="theme-toggle-mobile" class="icon-btn" aria-label="Toggle Theme">&#9788;</button>
+    </header>
+
+    <!-- Sidebar -->
+    <aside id="sidebar" class="sidebar">
+      <div class="brand">
+        <div class="brand-badge">B.Tech CSE · Sem 4+</div>
+        <h1>CSE Marathon Hub</h1>
+        <p class="brand-sub">26-Week Deep Mastery Plan<br/>Cloud · AI/ML · Cybersecurity</p>
+      </div>
+
+      <!-- Overall Progress Card -->
+      <div class="progress-card">
+        <div class="progress-row">
+          <span>Overall Mastery</span>
+          <strong id="overall-pct">0%</strong>
+        </div>
+        <div class="progress-track">
+          <div id="overall-bar" class="progress-fill" style="width: 0%"></div>
+        </div>
+        <div class="progress-meta">
+          <span id="overall-counts">0 / 0 tasks</span>
+          <span id="lc-mini-badge">LC: 0 solved</span>
+        </div>
+      </div>
+
+      <!-- Navigation -->
+      <nav class="nav-list" aria-label="Course Phases">
+        <button class="nav-item active" data-view="overview">
+          <span class="nav-icon">&#127919;</span>
+          <span class="nav-text">
+            <strong>Marathon Overview</strong>
+            <small>26-Week Map &amp; Daily Routine</small>
+          </span>
+        </button>
+
+        <div class="nav-section-label">Learning Phases</div>
+
+        <button class="nav-item" data-view="phase-0">
+          <span class="nav-icon">&#128640;</span>
+          <span class="nav-text">
+            <strong>Phase 0 · Launchpad</strong>
+            <small>Weeks 1–3 · Lang, Git, Linux, Net</small>
+          </span>
+          <span class="nav-pct" data-pct="phase-0">0%</span>
+        </button>
+
+        <button class="nav-item" data-view="phase-1">
+          <span class="nav-icon">&#9729;&#65039;</span>
+          <span class="nav-text">
+            <strong>Phase 1 · Cloud &amp; DevOps</strong>
+            <small>Weeks 4–9 · AWS, Docker, CI/CD</small>
+          </span>
+          <span class="nav-pct" data-pct="phase-1">0%</span>
+        </button>
+
+        <button class="nav-item" data-view="phase-2">
+          <span class="nav-icon">&#129302;</span>
+          <span class="nav-text">
+            <strong>Phase 2 · AI + ML &amp; GenAI</strong>
+            <small>Weeks 10–16 · Math, ML, RAG, Eval</small>
+          </span>
+          <span class="nav-pct" data-pct="phase-2">0%</span>
+        </button>
+
+        <button class="nav-item" data-view="phase-3">
+          <span class="nav-icon">&#128737;&#65039;</span>
+          <span class="nav-text">
+            <strong>Phase 3 · Cybersecurity</strong>
+            <small>Weeks 17–22 · OWASP, Cloud, AI Sec</small>
+          </span>
+          <span class="nav-pct" data-pct="phase-3">0%</span>
+        </button>
+
+        <button class="nav-item" data-view="phase-4">
+          <span class="nav-icon">&#127942;</span>
+          <span class="nav-text">
+            <strong>Phase 4 · Lock-In &amp; Launch</strong>
+            <small>Weeks 23–26 · Capstone &amp; Career</small>
+          </span>
+          <span class="nav-pct" data-pct="phase-4">0%</span>
+        </button>
+
+        <div class="nav-section-label">Daily Habit</div>
+
+        <button class="nav-item" data-view="leetcode">
+          <span class="nav-icon">&#9889;</span>
+          <span class="nav-text">
+            <strong>LeetCode &amp; DSA Lab</strong>
+            <small>1 Problem/Day + Pattern Log</small>
+          </span>
+        </button>
+      </nav>
+
+      <!-- Sidebar Footer Controls -->
+      <div class="sidebar-footer">
+        <button id="theme-toggle" class="btn-secondary full-width">&#9788; Toggle Light / Dark</button>
+        <div class="footer-actions">
+          <button id="export-btn" class="btn-ghost" title="Backup your progress">Export</button>
+          <button id="reset-btn" class="btn-ghost danger" title="Reset saved progress">Reset</button>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Main Content Area -->
+    <main id="main-content" class="main-content">
+      <!-- Dynamically rendered by app.js -->
+    </main>
+  </div>
+
+  <!-- Toast Notification -->
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <!-- Data Modules (loaded as classic scripts so file:// and http:// both work seamlessly) -->
+  <script src="data/overview.js"></script>
+  <script src="data/phase0.js"></script>
+  <script src="data/phase1.js"></script>
+  <script src="data/phase2.js"></script>
+  <script src="data/phase3.js"></script>
+  <script src="data/phase4.js"></script>
+  <script src="data/leetcode.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
